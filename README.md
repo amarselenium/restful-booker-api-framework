@@ -95,11 +95,3 @@ The report is also published automatically to **GitHub Pages** on each run of th
 ## 🔭 Next Steps
 
 * **Environment Isolation**: The suite currently runs against the live public `restful-booker.herokuapp.com` demo, which is shared and can change state between runs. A natural next step is mocking the API with **WireMock** (or a similar tool) to run the suite fully isolated, plus a per-environment config (`-Denv=qa|staging`) to switch targets without touching code.
-
----
-
-## 👤 Author
-
-* **[Luca Vinelli]**
-* **LinkedIn**: `https://www.linkedin.com/in/luca-vinelli-723291351/`
-* **GitHub**: `https://github.com/vinelis`
